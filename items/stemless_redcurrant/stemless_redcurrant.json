@@ -1,4 +1,5 @@
 {
+    "$schema": "https://raw.githubusercontent.com/Perhaps-Purloined/pp_core_addon/main/schemas/item.schema.json",
     "id": "core:stemless_redcurrant",
     "name": "Stemless Redcurrant",
     "tags": [
