@@ -1,5 +1,5 @@
 {
-    "$schema": "https://raw.githubusercontent.com/Perhaps-Purloined/pp_core_addon/main/schemas/item.schema.json",
+    "$schema": "https://raw.githubusercontent.com/Perhaps-Purloined/pp_item_manifest/main/item.schema.json",
     "id": "core:corn",
     "name": "Corn",
     "tags": [
