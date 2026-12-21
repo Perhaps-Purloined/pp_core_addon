@@ -1,0 +1,78 @@
+{
+    "name": "Capcay",
+    "sprite": "characters/capcay/capcay",
+    "spawn_condition": {
+        "RandomGeneration": {
+            "weight": 10
+        }
+    },
+    "animations": {
+        "appearance_animation": {
+            "kind": "SlideIn"
+        },
+        "disappearance_animation": {
+            "kind": "SlideOut",
+            "delay": 500
+        },
+        "idle_animation": "Hover"
+    },
+    "speech_lines": {
+        "interaction": {
+            "kind": "BuyInteraction",
+            "lines": [
+                {
+                    "kind": "line",
+                    "text": "Hi, I want to share some food with poor orphans."
+                },
+                {
+                    "kind": "line",
+                    "text": "If you have fruits and veggies, I'd love to buy them~."
+                },
+                {
+                    "kind": "line",
+                    "text": "Savory or sweet, anything goes."
+                }
+            ],
+            "tags": [
+                "produce"
+            ],
+            "buy_budget_range": [
+                250,
+                350
+            ]
+        },
+        "farewell": {
+            "lines": [
+                "Thanks, sugarcube! I bet they'll love it!"
+            ]
+        },
+        "speech_bubble_params": {
+            "interaction": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "right",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            },
+            "farewell": {
+                "delta_pos": [
+                    0,
+                    0
+                ],
+                "direction": "left",
+                "color": [
+                    255,
+                    255,
+                    255,
+                    255
+                ]
+            }
+        }
+    }
+}
