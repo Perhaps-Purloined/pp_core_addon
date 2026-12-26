@@ -1,4 +1,5 @@
 {
+    "$schema": "https://raw.githubusercontent.com/Perhaps-Purloined/pp_item_manifest/main/item.schema.json",
     "id": "core:wheat",
     "name": "Wheat",
     "tags": [
