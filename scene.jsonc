@@ -1,0 +1,62 @@
+{
+  "ceiling": {
+    "position": [
+      0,
+      336
+    ],
+    "size": [
+      1800,
+      130
+    ]
+  },
+  "floor": {
+    "position": [
+      0,
+      -306
+    ],
+    "size": [
+      1800,
+      268
+    ]
+  },
+  "baseboard": {
+    "position": [
+      0,
+      -188
+    ],
+    "size": [
+      1810,
+      34
+    ]
+  },
+  "wall": {
+    "position": [
+      0,
+      70
+    ],
+    "size": [
+      1800,
+      560
+    ]
+  },
+  "storefront_backdrop": {
+    "position": [
+      0,
+      166
+    ],
+    "size": [
+      458,
+      252
+    ]
+  },
+  "storefront_frame": {
+    "position": [
+      0,
+      164
+    ],
+    "size": [
+      520,
+      304
+    ]
+  }
+}
