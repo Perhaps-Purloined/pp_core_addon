@@ -1,0 +1,353 @@
+{
+  "frames": [
+    {
+      "filename": "window_shutters 0",
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 1",
+      "frame": {
+        "x": 520,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 2",
+      "frame": {
+        "x": 1040,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 3",
+      "frame": {
+        "x": 1560,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 4",
+      "frame": {
+        "x": 2080,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 5",
+      "frame": {
+        "x": 0,
+        "y": 270,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 6",
+      "frame": {
+        "x": 520,
+        "y": 270,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 7",
+      "frame": {
+        "x": 1040,
+        "y": 270,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 8",
+      "frame": {
+        "x": 1560,
+        "y": 270,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 9",
+      "frame": {
+        "x": 2080,
+        "y": 270,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 10",
+      "frame": {
+        "x": 0,
+        "y": 540,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 11",
+      "frame": {
+        "x": 520,
+        "y": 540,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 12",
+      "frame": {
+        "x": 1040,
+        "y": 540,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 13",
+      "frame": {
+        "x": 1560,
+        "y": 540,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    },
+    {
+      "filename": "window_shutters 14",
+      "frame": {
+        "x": 2080,
+        "y": 540,
+        "w": 520,
+        "h": 270
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 520,
+        "h": 270
+      },
+      "sourceSize": {
+        "w": 520,
+        "h": 270
+      },
+      "duration": 50
+    }
+  ],
+  "meta": {
+    "app": "Aseprite-compatible export",
+    "version": "1.3",
+    "image": "window_shutters.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 2600,
+      "h": 810
+    },
+    "scale": "1",
+    "frameTags": [
+      {
+        "name": "shutters",
+        "from": 0,
+        "to": 14,
+        "direction": "forward"
+      }
+    ]
+  }
+}

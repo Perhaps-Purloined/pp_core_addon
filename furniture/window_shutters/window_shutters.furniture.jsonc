@@ -1,0 +1,15 @@
+{
+  "sprite": "furniture/window_shutters/window_shutters",
+  "z_layer": "window_accent",
+  "tooltip": {
+    "title": "Window Shutter",
+    "text": "A wooden shutter flanking the storefront window."
+  },
+  "behavior": "window_shutters",
+  "aseprite": {
+    "metadata": "furniture/window_shutters/window_shutters.json",
+    "tag": "shutters",
+    "state": "coverage",
+    "initial": 1.0
+  }
+}
