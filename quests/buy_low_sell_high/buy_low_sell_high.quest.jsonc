@@ -1,0 +1,97 @@
+{
+    "id": "core:buy_low_sell_high",
+    "name": "Buy low, sell high",
+    "description": "Make 100 coins in profit by buying low and selling high.",
+    "phases": [
+        {
+            "name": "Make money",
+            "requirements": [
+                {
+                    "kind": "MakeCoins",
+                    "amount": 100
+                }
+            ],
+            "on_complete": [
+                {
+                    "kind": "PredetermineNextVisitor",
+                    "character_name": "Mentor"
+                },
+                {
+                    "kind": "CustomInteractionTriggered",
+                    "interaction_name": "buy_low_sell_high_complete"
+                }
+            ]
+        },
+        {
+            "name": "Talk to the Mentor",
+            "requirements": [
+                {
+                    "kind": "TalkToCharacter",
+                    "character_name": "Mentor"
+                }
+            ],
+            "on_complete": []
+        },
+        {
+            "name": "End the day",
+            "requirements": [
+                {
+                    "kind": "EndDay"
+                }
+            ],
+            "on_complete": []
+        }
+    ],
+    "on_complete": [],
+    "custom_interactions": [
+                {
+                    "name": "buy_low_sell_high_complete",
+                    "kind": "Lines",
+                    "skippable": false,
+                    "lines": [
+                        {
+                            "kind": "line",
+                            "text": "Hello there! I see you've made some sweet-sweet money!"
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Well done! I hope you feel empowered and want to somehow express your gratitude to your mentor."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "And what can be a better way to show it than with a small token of appreciation?"
+                        },
+                        {
+                            "kind": "line",
+                            "text": "I know, you're thrilled!"
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Thrilled about sharing your hard-earned profits with your master!"
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Let's call it a \"franchise fee\"!"
+                        },
+                        {
+                            "kind": "line_and_modifiers",
+                            "text": "Yoink!",
+                            "modifiers": [
+                                {
+                                    "kind": "DeductCoins",
+                                    "amount": 100
+                                }
+                            ]
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Sharing is caring!"
+                        },
+                        {
+                            "kind": "line",
+                            "text": "I'll be back to share some of my knowledge later."
+                        }
+                    ]
+                }
+    ]
+}

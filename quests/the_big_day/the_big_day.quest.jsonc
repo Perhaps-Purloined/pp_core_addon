@@ -1,0 +1,113 @@
+{
+    "id": "core:the_big_day",
+    "name": "The big day",
+    "description": "Get ready for your first day as the shopkeeper.",
+    "phases": [
+        {
+            "name": "Take stock of the items",
+            "requirements": [
+                {
+                    "kind": "OpenInventoryLedger"
+                }
+            ],
+            "on_complete": []
+        },
+        {
+            "name": "End the day",
+            "requirements": [
+                {
+                    "kind": "CloseShutters"
+                },
+                {
+                    "kind": "EndDay"
+                }
+            ],
+            "on_complete": [
+                {
+                    "kind": "PredetermineNextVisitor",
+                    "character_name": "Mentor"
+                },
+                {
+                    "kind": "CustomInteractionTriggered",
+                    "interaction_name": "mentor_second_visit_morning"
+                }
+            ]
+        },
+        {
+            "name": "Open the shutters and ring the service bell to start the day",
+            "requirements": [
+                {
+                    "kind": "OpenShutters"
+                },
+                {
+                    "kind": "RingServiceBell"
+                }
+            ],
+            "on_complete": []
+        }
+    ],
+    "on_complete": [],
+    "custom_interactions": [
+                {
+                    "name": "mentor_second_visit_morning",
+                    "kind": "LinesAndModifiers",
+                    "skippable": false,
+                    "lines": [
+                        {
+                            "kind": "line",
+                            "text": "Good morning, sleeping booty."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "I hope you got some good rest?"
+                        },
+                        {
+                            "kind": "line",
+                            "text": "At first, your primary focus should be making some sweet-sweet money."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "At the end of each week, you'll have to pay rent to the landlord."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Each visitor can either sell or buy something from you, frequently both."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Oftentimes, the visitors will offer you a wholesale discount if you take all of their stock."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Buying low and selling high is one way to make a profit."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Later on, you can make money by doing other things, such as grooming cute pets..."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "Or you may fancy doing some hardcore, big-brain alchemy."
+                        },
+                        {
+                            "kind": "line",
+                            "text": "The choice is yours."
+                        },
+                        {
+                            "kind": "line_and_modifiers",
+                            "text": "I'll be back once you make some money.",
+                            "modifiers": [
+                                {
+                                    "kind": "Quest",
+                                    "quest": "core:buy_low_sell_high"
+                                },
+                                {
+                                    "kind": "PredetermineNextVisitor",
+                                    "character_name": "Crop Farmer"
+                                }
+                            ]
+                        }
+                    ]
+                }
+    ]
+}
