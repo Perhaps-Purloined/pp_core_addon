@@ -13,5 +13,9 @@
     "asset_orientation": "North",
     "base_price": 40,
     "sprite": "items/cabbage/cabbage",
-    "chance_weight": 300
+    "chance_weight": 300,
+    "source": {
+        "kind": "exclusive",
+        "artist": "Boxedraccon"
+    }
 }

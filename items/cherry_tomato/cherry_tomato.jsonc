@@ -13,5 +13,9 @@
     "asset_orientation": "North",
     "base_price": 6,
     "sprite": "items/cherry_tomato/cherry_tomato",
-    "chance_weight": 200
+    "chance_weight": 200,
+    "source": {
+        "kind": "exclusive",
+        "artist": "Boxedraccon"
+    }
 }

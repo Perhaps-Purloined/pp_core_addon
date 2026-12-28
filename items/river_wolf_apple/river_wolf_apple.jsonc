@@ -13,5 +13,9 @@
     "asset_orientation": "North",
     "base_price": 100,
     "sprite": "items/river_wolf_apple/river_wolf_apple",
-    "chance_weight": 100
+    "chance_weight": 100,
+    "source": {
+        "kind": "exclusive",
+        "artist": "Boxedraccon"
+    }
 }
