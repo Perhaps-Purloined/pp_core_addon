@@ -12,6 +12,7 @@
     "default_orientation": "North",
     "asset_orientation": "North",
     "base_price": 25,
+    // The sprite was code-generated
     "sprite": "items/corn/corn",
     "chance_weight": 1000
 }

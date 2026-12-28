@@ -13,5 +13,9 @@
     "asset_orientation": "North",
     "base_price": 6,
     "sprite": "items/cherry/cherry",
-    "chance_weight": 2500
+    "chance_weight": 2500,
+    "source": {
+        "kind": "exclusive",
+        "artist": "sterlingso"
+    }
 }
