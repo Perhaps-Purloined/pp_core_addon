@@ -16,6 +16,13 @@
       "runtime_format": "wav"
     },
     {
+      "id": "door_knocking",
+      "path": "sounds/door_knocking/door_knocking",
+      "volume": 1.0,
+      "source_name": "fast-knocking-on-door-352704",
+      "runtime_format": "mp3"
+    },
+    {
       "id": "coin_rattling",
       "path": "sounds/coin_rattling/coin_rattling",
       "volume": 1.0,

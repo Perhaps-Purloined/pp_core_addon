@@ -7,6 +7,14 @@
             "queue_spawn_position": "Head"
         }
     },
+    "startup_visit": {
+        "text": "*knocking*",
+        "until": "shutters_opening",
+        "sound": {
+            "id": "door_knocking",
+            "pause_ms": 2000
+        }
+    },
     "animations": {
         "appearance_animation": {
             "kind": "SlideIn"
@@ -24,7 +32,11 @@
             "lines": [
                 {
                     "kind": "line",
-                    "text": "Ah, good. You're the new keeper."
+                    "text": "Hello!"
+                },
+                {
+                    "kind": "line",
+                    "text": "I see you're the new keeper!"
                 },
                 {
                     "kind": "line",
