@@ -1,0 +1,5 @@
+{
+  "id": "core:knocking",
+  "kind": "knocking",
+  "sprite": "hud_effects/knocking/knocking"
+}
