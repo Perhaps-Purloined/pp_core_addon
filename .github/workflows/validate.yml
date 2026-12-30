@@ -1,0 +1,27 @@
+name: Validate core addon
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          submodules: recursive
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - name: Verify vendored manifests
+        run: ./manifests/scripts/verify.sh
+      - name: Install schema validator
+        run: python3 -m pip install check-jsonschema
+      - name: Validate core resources
+        run: ./scripts/validate.sh
