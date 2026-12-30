@@ -7,7 +7,8 @@
             "name": "Take stock of the items",
             "requirements": [
                 {
-                    "kind": "OpenInventoryLedger"
+                    "kind": "OpenInventoryLedger",
+                    "description": "Take stock of the items in the inventory ledger"
                 }
             ],
             "on_complete": []
@@ -16,10 +17,12 @@
             "name": "End the day",
             "requirements": [
                 {
-                    "kind": "CloseShutters"
+                    "kind": "CloseShutters",
+                    "description": "Close the shutters"
                 },
                 {
-                    "kind": "EndDay"
+                    "kind": "EndDay",
+                    "description": "Go to bed"
                 }
             ],
             "on_complete": [
@@ -37,10 +40,12 @@
             "name": "Open the shutters and ring the service bell to start the day",
             "requirements": [
                 {
-                    "kind": "OpenShutters"
+                    "kind": "OpenShutters",
+                    "description": "Open the shutters"
                 },
                 {
-                    "kind": "RingServiceBell"
+                    "kind": "RingServiceBell",
+                    "description": "Ring the service bell"
                 }
             ],
             "on_complete": []

@@ -8,6 +8,7 @@
             "requirements": [
                 {
                     "kind": "MakeCoins",
+                    "description": "Make profit",
                     "amount": 100
                 }
             ],
@@ -27,6 +28,7 @@
             "requirements": [
                 {
                     "kind": "TalkToCharacter",
+                    "description": "Talk to Mentor",
                     "character_name": "Mentor"
                 }
             ],
@@ -36,7 +38,8 @@
             "name": "End the day",
             "requirements": [
                 {
-                    "kind": "EndDay"
+                    "kind": "EndDay",
+                    "description": "Go to bed"
                 }
             ],
             "on_complete": []
