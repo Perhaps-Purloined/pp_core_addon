@@ -28,6 +28,27 @@
       "volume": 1.0,
       "source_name": "universfield-coin-drop-229314",
       "runtime_format": "wav"
+    },
+    {
+      "id": "ledger_pickup",
+      "path": "sounds/ledger_pickup/ledger_pickup",
+      "volume": 1.0,
+      "source_name": "book-foley-finger-slide-1-186130",
+      "runtime_format": "wav"
+    },
+    {
+      "id": "shutters_open",
+      "path": "sounds/shutters_open/shutters_open",
+      "volume": 1.0,
+      "source_name": "household-door-open-close-45475",
+      "runtime_format": "wav"
+    },
+    {
+      "id": "shutters_close",
+      "path": "sounds/shutters_close/shutters_close",
+      "volume": 1.0,
+      "source_name": "household-door-open-close-45475",
+      "runtime_format": "wav"
     }
   ],
   "music": []
