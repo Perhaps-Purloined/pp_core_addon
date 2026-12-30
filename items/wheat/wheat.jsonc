@@ -1,5 +1,5 @@
 {
-    "$schema": "https://raw.githubusercontent.com/Perhaps-Purloined/pp_item_manifest/main/item.schema.json",
+    "$schema": "../../manifests/item/item.schema.json",
     "id": "core:wheat",
     "name": "Wheat",
     "tags": [
@@ -12,7 +12,6 @@
     "default_orientation": "East",
     "asset_orientation": "North",
     "base_price": 10,
-    // The sprite was code-generated
     "sprite": "items/wheat/wheat",
     "chance_weight": 1000
 }

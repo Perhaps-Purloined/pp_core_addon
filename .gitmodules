@@ -1,0 +1,4 @@
+[submodule "manifests"]
+	path = manifests
+	url = https://github.com/Perhaps-Purloined/pp_manifests.git
+	branch = main
