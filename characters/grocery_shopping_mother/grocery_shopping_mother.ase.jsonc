@@ -1,0 +1,136 @@
+{
+  "$schema": "../../manifests/ase/ase.schema.json",
+  "ase_path": "grocery_shopping_mother.ase",
+  "source_path": "characters/grocery_shopping_mother/grocery_shopping_mother.png",
+  "width": 48,
+  "height": 48,
+  "frame_count": 1,
+  "layers": [
+    {
+      "index": 0,
+      "name": "hair | hair | brown hair",
+      "ramp_id": "hair",
+      "material": "hair",
+      "comment": "Three hair regions using the hair material.",
+      "semantic_use": "brown hair",
+      "primary_use": "three hair regions"
+    },
+    {
+      "index": 1,
+      "name": "pelerine | cloth | brown pelerine",
+      "ramp_id": "pelerine",
+      "material": "cloth",
+      "comment": "Shoulder pelerine using the cloth material.",
+      "semantic_use": "brown pelerine",
+      "primary_use": "shoulder pelerine"
+    },
+    {
+      "index": 2,
+      "name": "pouch-band | cloth | pouch band",
+      "ramp_id": "pouch-band",
+      "material": "cloth",
+      "comment": "Pouch pocket top band using the cloth material.",
+      "semantic_use": "pouch band",
+      "primary_use": "pouch pocket top band"
+    },
+    {
+      "index": 3,
+      "name": "skin | skin | skin",
+      "ramp_id": "skin",
+      "material": "skin",
+      "comment": "Face and hands using the skin material.",
+      "semantic_use": "skin",
+      "primary_use": "face and hands"
+    },
+    {
+      "index": 4,
+      "name": "tunic | cloth | brown tunic",
+      "ramp_id": "tunic",
+      "material": "cloth",
+      "comment": "Tunic and sleeves using the cloth material.",
+      "semantic_use": "brown tunic",
+      "primary_use": "tunic and sleeves"
+    },
+    {
+      "index": 5,
+      "name": "cloth-headband | cloth | brown cloth headband",
+      "ramp_id": "cloth-headband",
+      "material": "cloth",
+      "comment": "Headband using the cloth material.",
+      "semantic_use": "brown cloth headband",
+      "primary_use": "headband"
+    },
+    {
+      "index": 6,
+      "name": "pouch-pocket | cloth | brown pouch pocket",
+      "ramp_id": "pouch-pocket",
+      "material": "cloth",
+      "comment": "Pouch pocket using the cloth material.",
+      "semantic_use": "brown pouch pocket",
+      "primary_use": "pouch pocket"
+    },
+    {
+      "index": 7,
+      "name": "eyes | eye-accent | black eyes",
+      "ramp_id": "eyes",
+      "material": "eye-accent",
+      "comment": "Eyes using the eye-accent material.",
+      "semantic_use": "black eyes",
+      "primary_use": "eyes"
+    },
+    {
+      "index": 8,
+      "name": "mouth | facial-detail | black mouth",
+      "ramp_id": "mouth",
+      "material": "facial-detail",
+      "comment": "Mouth using the facial-detail material.",
+      "semantic_use": "black mouth",
+      "primary_use": "mouth"
+    },
+    {
+      "index": 9,
+      "name": "black-pants | cloth | black pants",
+      "ramp_id": "black-pants",
+      "material": "cloth",
+      "comment": "Pants using the cloth material.",
+      "semantic_use": "black pants",
+      "primary_use": "pants"
+    },
+    {
+      "index": 10,
+      "name": "embroidery-stems-leaves | thread | green embroidery stems and leaves",
+      "ramp_id": "embroidery-stems-leaves",
+      "material": "thread",
+      "comment": "Floral embroidery stems and leaves using the thread material.",
+      "semantic_use": "green embroidery stems and leaves",
+      "primary_use": "floral embroidery stems and leaves"
+    },
+    {
+      "index": 11,
+      "name": "embroidery-poppy-petals | thread | red poppy petals",
+      "ramp_id": "embroidery-poppy-petals",
+      "material": "thread",
+      "comment": "Floral embroidery poppy petals using the thread material.",
+      "semantic_use": "red poppy petals",
+      "primary_use": "floral embroidery poppy petals"
+    },
+    {
+      "index": 12,
+      "name": "embroidery-seed-pods | thread | green poppy seed pods",
+      "ramp_id": "embroidery-seed-pods",
+      "material": "thread",
+      "comment": "Floral embroidery seed pods using the thread material.",
+      "semantic_use": "green poppy seed pods",
+      "primary_use": "floral embroidery seed pods"
+    },
+    {
+      "index": 13,
+      "name": "embroidery-poppy-centers | thread | black poppy centers",
+      "ramp_id": "embroidery-poppy-centers",
+      "material": "thread",
+      "comment": "Floral embroidery poppy centers using the thread material.",
+      "semantic_use": "black poppy centers",
+      "primary_use": "floral embroidery poppy centers"
+    }
+  ]
+}
