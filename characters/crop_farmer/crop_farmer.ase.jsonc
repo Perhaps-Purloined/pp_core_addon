@@ -1,0 +1,118 @@
+{
+  "$schema": "../../manifests/ase/ase.schema.json",
+  "ase_path": "crop_farmer.ase",
+  "source_path": "characters/crop_farmer/crop_farmer.png",
+  "width": 48,
+  "height": 48,
+  "frame_count": 1,
+  "layers": [
+    {
+      "index": 0,
+      "name": "green-linen-shirt | linen | green linen shirt",
+      "ramp_id": "green-linen-shirt",
+      "material": "linen",
+      "comment": "Shirt and sleeves using the linen material.",
+      "semantic_use": "green linen shirt",
+      "primary_use": "shirt and sleeves"
+    },
+    {
+      "index": 1,
+      "name": "skin | skin | skin",
+      "ramp_id": "skin",
+      "material": "skin",
+      "comment": "Head, neck, and hands using the skin material.",
+      "semantic_use": "skin",
+      "primary_use": "head, neck, and hands"
+    },
+    {
+      "index": 2,
+      "name": "straw-hat | straw | straw hat",
+      "ramp_id": "straw-hat",
+      "material": "straw",
+      "comment": "Hat brim and crown using the straw material.",
+      "semantic_use": "straw hat",
+      "primary_use": "hat brim and crown"
+    },
+    {
+      "index": 3,
+      "name": "eyes | eye-accent | black eyes",
+      "ramp_id": "eyes",
+      "material": "eye-accent",
+      "comment": "Eyes using the eye-accent material.",
+      "semantic_use": "black eyes",
+      "primary_use": "eyes"
+    },
+    {
+      "index": 4,
+      "name": "black-pants | cloth | black pants",
+      "ramp_id": "black-pants",
+      "material": "cloth",
+      "comment": "Pants using the cloth material.",
+      "semantic_use": "black pants",
+      "primary_use": "pants"
+    },
+    {
+      "index": 5,
+      "name": "hair | hair | brown hair",
+      "ramp_id": "hair",
+      "material": "hair",
+      "comment": "Side hair and sideburns using the hair material.",
+      "semantic_use": "brown hair",
+      "primary_use": "side hair and sideburns"
+    },
+    {
+      "index": 6,
+      "name": "mouth | facial-detail | brown mouth",
+      "ramp_id": "mouth",
+      "material": "facial-detail",
+      "comment": "Mouth using the facial-detail material.",
+      "semantic_use": "brown mouth",
+      "primary_use": "mouth"
+    },
+    {
+      "index": 7,
+      "name": "wooden-shovel-handle | wood | wooden shovel handle",
+      "ramp_id": "wooden-shovel-handle",
+      "material": "wood",
+      "comment": "Shovel shaft and handle using the wood material.",
+      "semantic_use": "wooden shovel handle",
+      "primary_use": "shovel shaft and handle"
+    },
+    {
+      "index": 8,
+      "name": "leather-belt | leather | brown leather belt",
+      "ramp_id": "leather-belt",
+      "material": "leather",
+      "comment": "Belt using the leather material.",
+      "semantic_use": "brown leather belt",
+      "primary_use": "belt"
+    },
+    {
+      "index": 9,
+      "name": "belt-buckle | wrought-iron | rusty iron belt buckle",
+      "ramp_id": "belt-buckle",
+      "material": "wrought-iron",
+      "comment": "Belt buckle using the wrought-iron material.",
+      "semantic_use": "rusty iron belt buckle",
+      "primary_use": "belt buckle"
+    },
+    {
+      "index": 10,
+      "name": "shovel-head | wrought-iron | rusty iron shovel head",
+      "ramp_id": "shovel-head",
+      "material": "wrought-iron",
+      "comment": "Shovel head and socket using the wrought-iron material.",
+      "semantic_use": "rusty iron shovel head",
+      "primary_use": "shovel head and socket"
+    },
+    {
+      "index": 11,
+      "name": "shovel-d-grip | wood | wooden shovel D-grip",
+      "ramp_id": "shovel-d-grip",
+      "material": "wood",
+      "comment": "D-grip using the wood material.",
+      "semantic_use": "wooden shovel D-grip",
+      "primary_use": "D-grip"
+    }
+  ]
+}
