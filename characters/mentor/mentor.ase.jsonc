@@ -1,0 +1,127 @@
+{
+  "$schema": "../../manifests/ase/ase.schema.json",
+  "ase_path": "mentor.ase",
+  "source_path": "characters/mentor/mentor.gen.png",
+  "width": 48,
+  "height": 48,
+  "frame_count": 1,
+  "layers": [
+    {
+      "index": 0,
+      "name": "mustache | hair | brown mustache",
+      "ramp_id": "mustache",
+      "material": "hair",
+      "comment": "Mustache using the hair material.",
+      "semantic_use": "brown mustache",
+      "primary_use": "mustache"
+    },
+    {
+      "index": 1,
+      "name": "vest | cloth | brown vest",
+      "ramp_id": "vest",
+      "material": "cloth",
+      "comment": "Vest using the cloth material.",
+      "semantic_use": "brown vest",
+      "primary_use": "vest"
+    },
+    {
+      "index": 2,
+      "name": "tunic-sleeves | cloth | brown tunic sleeves",
+      "ramp_id": "tunic-sleeves",
+      "material": "cloth",
+      "comment": "Tunic sleeves using the cloth material.",
+      "semantic_use": "brown tunic sleeves",
+      "primary_use": "tunic sleeves"
+    },
+    {
+      "index": 3,
+      "name": "skin | skin | skin",
+      "ramp_id": "skin",
+      "material": "skin",
+      "comment": "Face and neck using the skin material.",
+      "semantic_use": "skin",
+      "primary_use": "face and neck"
+    },
+    {
+      "index": 4,
+      "name": "khaki-pants | cotton | khaki cotton pants",
+      "ramp_id": "khaki-pants",
+      "material": "cotton",
+      "comment": "Pants using the cotton material.",
+      "semantic_use": "khaki cotton pants",
+      "primary_use": "pants"
+    },
+    {
+      "index": 5,
+      "name": "hair | hair | brown hair",
+      "ramp_id": "hair",
+      "material": "hair",
+      "comment": "Hair using the hair material.",
+      "semantic_use": "brown hair",
+      "primary_use": "hair"
+    },
+    {
+      "index": 6,
+      "name": "fez | felt | red fez",
+      "ramp_id": "fez",
+      "material": "felt",
+      "comment": "Fez using the felt material.",
+      "semantic_use": "red fez",
+      "primary_use": "fez"
+    },
+    {
+      "index": 7,
+      "name": "short-sleeved-undershirt | cloth | red short-sleeved undershirt",
+      "ramp_id": "short-sleeved-undershirt",
+      "material": "cloth",
+      "comment": "Short-sleeved undershirt using the cloth material.",
+      "semantic_use": "red short-sleeved undershirt",
+      "primary_use": "short-sleeved undershirt"
+    },
+    {
+      "index": 8,
+      "name": "eyes | eye-accent | black eyes",
+      "ramp_id": "eyes",
+      "material": "eye-accent",
+      "comment": "Eyes using the eye-accent material.",
+      "semantic_use": "black eyes",
+      "primary_use": "eyes"
+    },
+    {
+      "index": 9,
+      "name": "fez-tassel | thread | black fez tassel",
+      "ramp_id": "fez-tassel",
+      "material": "thread",
+      "comment": "Fez tassel using the thread material.",
+      "semantic_use": "black fez tassel",
+      "primary_use": "fez tassel"
+    },
+    {
+      "index": 10,
+      "name": "pants-crescent-embroidery | thread | gold crescent embroidery",
+      "ramp_id": "pants-crescent-embroidery",
+      "material": "thread",
+      "comment": "Pants crescent embroidery using the thread material.",
+      "semantic_use": "gold crescent embroidery",
+      "primary_use": "pants crescent embroidery"
+    },
+    {
+      "index": 11,
+      "name": "fez-gold-leaf | embroidery | gold-leaf fez decoration",
+      "ramp_id": "fez-gold-leaf",
+      "material": "embroidery",
+      "comment": "Fez decoration using the embroidery material.",
+      "semantic_use": "gold-leaf fez decoration",
+      "primary_use": "fez decoration"
+    },
+    {
+      "index": 12,
+      "name": "pants-bronze-button | bronze | bronze pants button",
+      "ramp_id": "pants-bronze-button",
+      "material": "bronze",
+      "comment": "Pants button using the bronze material.",
+      "semantic_use": "bronze pants button",
+      "primary_use": "pants button"
+    }
+  ]
+}
