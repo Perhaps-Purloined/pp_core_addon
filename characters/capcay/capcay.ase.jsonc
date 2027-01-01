@@ -1,0 +1,82 @@
+{
+  "$schema": "../../manifests/ase/ase.schema.json",
+  "ase_path": "capcay.ase",
+  "source_path": "characters/capcay/capcay.png",
+  "width": 48,
+  "height": 48,
+  "frame_count": 1,
+  "layers": [
+    {
+      "index": 0,
+      "name": "horns | horn | brown horns",
+      "ramp_id": "horns",
+      "material": "horn",
+      "comment": "Horns using the horn material.",
+      "semantic_use": "brown horns",
+      "primary_use": "horns"
+    },
+    {
+      "index": 1,
+      "name": "pink-hair | hair | pink hair",
+      "ramp_id": "pink-hair",
+      "material": "hair",
+      "comment": "Hair and highlights using the hair material.",
+      "semantic_use": "pink hair",
+      "primary_use": "hair and highlights"
+    },
+    {
+      "index": 2,
+      "name": "heart-embroidery | thread | pink heart embroidery",
+      "ramp_id": "heart-embroidery",
+      "material": "thread",
+      "comment": "Heart embroidery using the thread material.",
+      "semantic_use": "pink heart embroidery",
+      "primary_use": "heart embroidery"
+    },
+    {
+      "index": 3,
+      "name": "skin | skin | skin",
+      "ramp_id": "skin",
+      "material": "skin",
+      "comment": "Face, hands, and legs using the skin material.",
+      "semantic_use": "skin",
+      "primary_use": "face, hands, and legs"
+    },
+    {
+      "index": 4,
+      "name": "blue-cloth | cloth | blue clothing",
+      "ramp_id": "blue-cloth",
+      "material": "cloth",
+      "comment": "Clothing and outline using the cloth material.",
+      "semantic_use": "blue clothing",
+      "primary_use": "clothing and outline"
+    },
+    {
+      "index": 5,
+      "name": "white-detail | fabric-highlight | white clothing detail",
+      "ramp_id": "white-detail",
+      "material": "fabric-highlight",
+      "comment": "White detail using the fabric-highlight material.",
+      "semantic_use": "white clothing detail",
+      "primary_use": "white detail"
+    },
+    {
+      "index": 6,
+      "name": "eyes | eye-accent | red eyes",
+      "ramp_id": "eyes",
+      "material": "eye-accent",
+      "comment": "Eyes using the eye-accent material.",
+      "semantic_use": "red eyes",
+      "primary_use": "eyes"
+    },
+    {
+      "index": 7,
+      "name": "earrings | jewelry | red earrings",
+      "ramp_id": "earrings",
+      "material": "jewelry",
+      "comment": "Earrings using the jewelry material.",
+      "semantic_use": "red earrings",
+      "primary_use": "earrings"
+    }
+  ]
+}
