@@ -1,6 +1,44 @@
 {
   "sprite": "furniture/display_case/display_case",
   "z_layer": "showcase",
+  "seethrough": [
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [-62, 78.5], "size": [21, 22] }
+    },
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [-0.5, 78.5], "size": [66, 22] }
+    },
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [61, 78.5], "size": [21, 22] }
+    },
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [-62, 6.5], "size": [21, 22] }
+    },
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [-0.5, 6.5], "size": [66, 22] }
+    },
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [61, 6.5], "size": [21, 22] }
+    },
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [-62, -65.5], "size": [21, 22] }
+    },
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [-0.5, -65.5], "size": [66, 22] }
+    },
+    {
+      "visible_z_layer": "visitors",
+      "rect": { "offset": [61, -65.5], "size": [21, 22] }
+    }
+  ],
   "tooltip": {
     "title": "Display Case",
     "text": "Attract buyers with goods and sellers with signs in order to make money through trades. Advertise your services with certificates in order to monetize your skills. Changing its contents in the middle of the day has no effect."
